@@ -14,6 +14,16 @@ fileName.c
 ### RTOS tasks
 ```
 
+```
+### RTOS Handles
+```
+
+```
+
+### Functions
+```
+### Variables
+### DEFINES
 
 ## Code Documentation (Commenting)
 
