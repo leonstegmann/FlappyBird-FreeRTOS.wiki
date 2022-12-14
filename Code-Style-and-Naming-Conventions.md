@@ -17,13 +17,21 @@ fileName.c
 ```
 ### RTOS Handles
 ```
-
+MyName
 ```
 
 ### Functions
 ```
+myFunction
+```
 ### Variables
+```
+my_variable
+```
 ### DEFINES
+```
+MY_DEFINE
+```
 
 ## Code Documentation (Commenting)
 
