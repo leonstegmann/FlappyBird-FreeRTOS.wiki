@@ -1,4 +1,4 @@
 Welcome to the FlappyBird-FreeRTOS wiki!
 
-## General
+For now the Wiki contains [Code-Style and Naming-Conventions](https://github.com/leonstegmann/FlappyBird-FreeRTOS/wiki/Code-Style-and-Naming-Conventions)
 
