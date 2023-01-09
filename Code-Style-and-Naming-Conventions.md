@@ -1,4 +1,3 @@
-# Coding Style
 As this project is based on FreeRTOS, their suggested [FreeRTOS-Coding-Style](https://www.freertos.org/FreeRTOS-Coding-Standard-and-Style-Guide.html) is to use as a guideline.  
 Nevertheless, we made our specifications for simplicity as this is a starter project.
 
@@ -77,8 +76,9 @@ Herefor inline comments should be used.
 ```
 int i; //iterator for the while-loop 
 ```
+## Coding Style
 
-## Spacing
+### Spacing
 ```
 if (condition == true) {
 
@@ -92,7 +92,7 @@ void myFuction() {
 }
 ```
 
-## Structs
+### Structs
 ```
 typedef struct object object_t;
 
