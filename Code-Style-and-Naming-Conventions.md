@@ -32,10 +32,10 @@ my_variable
 MY_DEFINE
 ```
 
-## Code Documentation (Commenting)
+## Code Documentation
 
 This project's documentation uses [Doxygen](https://www.doxygen.nl/manual/docblocks.html).  
-How to do so is show in the following
+How to do so is shown in the following
 
 ### Files
 The following can (optional) be set at the top of a file.
@@ -47,7 +47,7 @@ The following can (optional) be set at the top of a file.
  */
 ```
 ### Functions
-The documentation of functions should be done in the header-file.
+The documentation of functions should be done in the header file.
 ```
 /**
  * @brief here shortly describe what the function does or is for
