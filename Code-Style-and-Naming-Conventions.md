@@ -3,7 +3,7 @@ Nevertheless, we made our specifications for simplicity as this is a starter pro
 
 ## Naming conventions
 
-### File Suffixes
+### File suffixes
 Header-Files and
 Source-Files
 ```
@@ -14,7 +14,7 @@ fileName.c
 ```
 vTaskName
 ```
-### RTOS Handles
+### RTOS handles
 ```
 MyName
 ```
@@ -27,7 +27,7 @@ myFunction
 ```
 my_variable
 ```
-### DEFINES
+### Defines
 ```
 MY_DEFINE
 ```
@@ -58,7 +58,7 @@ The documentation of functions should be done in the header file.
 int myFunction(int a, int b);
 ```
 
-### Structs (Classes)
+### Structs
 ```
 /**
  * @brief a brief Description
