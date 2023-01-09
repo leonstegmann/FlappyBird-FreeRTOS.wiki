@@ -102,7 +102,7 @@ struct object{
    SemaphoreHandle_t lock;
 };
 ```
-## Private and Public usage
+
 
 
 
